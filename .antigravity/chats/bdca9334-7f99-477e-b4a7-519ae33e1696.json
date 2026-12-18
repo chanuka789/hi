@@ -3,7 +3,7 @@
   "name": "hi",
   "createdAt": "2026-12-18T18:16:35.570Z",
   "filename": "bdca9334-7f99-477e-b4a7-519ae33e1696.json",
-  "geminiStarted": false,
+  "geminiStarted": true,
   "messages": [
     {
       "id": "3b0bf506-f42f-4ffd-b5e6-f28f16e42e16",
@@ -15,6 +15,18 @@
       "parent_message_id": null,
       "created_at": "2026-12-18T18:17:11.189Z",
       "sender": "ios",
+      "is_cancelled": false
+    },
+    {
+      "id": "47c51f9e-fee2-44e9-9b56-65ffe4a78822",
+      "role": "agent",
+      "content": "Hi! How can I help you with your project today?",
+      "status": "completed",
+      "model": "gemini-4-neon-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": "3b0bf506-f42f-4ffd-b5e6-f28f16e42e16",
+      "created_at": "2026-12-18T18:17:17.981Z",
+      "sender": "macOS",
       "is_cancelled": false
     }
   ]
