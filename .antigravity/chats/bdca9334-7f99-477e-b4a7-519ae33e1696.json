@@ -28,6 +28,18 @@
       "created_at": "2026-12-18T18:17:17.981Z",
       "sender": "macOS",
       "is_cancelled": false
+    },
+    {
+      "id": "b873c125-0834-4225-a40f-6c25735d099d",
+      "role": "user",
+      "content": "list my git repos",
+      "status": "pending",
+      "model": "gemini-4-neon-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-18T18:18:32.805Z",
+      "sender": "ios",
+      "is_cancelled": false
     }
   ]
 }
